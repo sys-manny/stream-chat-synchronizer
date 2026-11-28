@@ -1,0 +1,28 @@
+# Rust
+/target/
+**/target/
+
+# Web interface
+node_modules/
+dist/
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+client_secret*.json
+
+# Local data
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# Editor and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
